@@ -1,4 +1,6 @@
-# Camel Salesforce Demo
+<p align="center">
+  <img src="assets/banner.png" alt="camel-salesforce-demo: Salesforce contacts with Apache Camel" width="800">
+</p>
 
 A Spring Boot application demonstrating integration with Salesforce using Apache Camel. This demo shows how to query Salesforce contacts using both REST endpoints and scheduled jobs.
 
