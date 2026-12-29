@@ -14,7 +14,7 @@ A Spring Boot application demonstrating integration with Salesforce using Apache
 ## Prerequisites
 
 - Java 17 or higher
-- Maven 3.6+
+- Maven 3.6.3+
 - Salesforce developer account
 - Salesforce Connected App credentials
 
@@ -98,11 +98,12 @@ The application runs two automated processes:
 
 - `SalesforceRouter.java`: Contains Camel route definitions
 - `App.java`: Spring Boot application entry point
+- `SalesforceRouterTest.java`: Tests of the routes with a local HTTP server in place of Salesforce
 - `application.properties`: Configuration properties
 
 ## Dependencies
 
-- Spring Boot 3.4.3
-- Apache Camel 4.10.2
+- Spring Boot 4.1
+- Apache Camel 4.22
 - Camel Salesforce Component
 - Camel Spring Boot Components
