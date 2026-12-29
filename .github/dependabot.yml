@@ -5,6 +5,13 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # Camel 4.24 needs Java 21, this project uses Java 17. Only patch versions
+      # are proposed; update to a new minor version by hand.
+      - dependency-name: "org.apache.camel*"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
+      - dependency-name: "org.springframework.boot*"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
     groups:
       # Camel needs a matching Spring Boot version, so both are updated together.
       maven-deps:
